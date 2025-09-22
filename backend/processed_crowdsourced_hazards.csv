@@ -1,0 +1,31 @@
+timestamp,hazard_type,severity,latitude,longitude,source_message,source
+2025-09-21T07:25:06.723216,road_closure,high,35.729,139.712,Road completely blocked near Ikebukuro station east exit due to debris. Avoid the area! #roadblock #Ikebukuro,social_media
+2025-09-21T03:25:06.723216,fire,critical,35.732,139.705,Small fire reported in a building near Rikkyo University main gate. Emergency services on site. #fire #RikkyoUniversity,social_media
+2025-09-21T05:24:06.723216,general_hazard,low,35.728,139.709,Partial road damage on Meiji-dori near Ikebukuro. Drive with caution. #roaddamage,social_media
+2025-09-21T05:45:06.723216,tsunami_flooding,critical,35.7315,139.703,"Reports of a gas leak incident near the intersection of Rikkyo-dori and Junisho-dori. High severity, evacuate nearby buildings. #gasleak #Toshima",official_report
+2025-09-21T06:44:06.723216,road_closure,high,35.7305,139.7045,Debris scattered across the sidewalk along Rikkyo-dori. Impassable for pedestrians. #debris #Rikkyo,social_media
+2025-09-21T08:15:06.723216,general_hazard,low,35.7298,139.7085,Power lines down near Ikebukuro West Exit Park. Area is cordoned off. #poweroutage,social_media
+2025-09-21T04:34:06.723216,general_hazard,low,35.7295,139.71,Official alert: Bridge instability detected on a pedestrian overpass near Ikebukuro Station. Avoid all overpasses in the area. #bridge_damage #official,official_report
+2025-09-21T07:51:06.723216,tsunami_flooding,high,42.913,133.4829,OFFICIAL BULLETIN: Tsunami advisory remains in effect for coastal regions. Follow evacuation orders.,official_report
+2025-09-21T23:05:06.723216,tsunami_flooding,low,30.9931,135.6499,"Family is safe, but the village is getting covered by water. #tsunamiflooding",social_media
+2025-09-21T04:42:06.723216,earthquake_impact,low,32.9438,130.2154,Is anyone else feeling these continuous tremors? So unsettling. #earthquake,social_media
+2025-09-21T00:45:06.723216,earthquake_impact,high,44.7718,137.0094,Strong shaking felt in Tokyo! People are panicking. #earthquake #Tokyo,social_media
+2025-09-21T19:07:06.723216,tsunami_flooding,high,42.2582,136.5012,Just heard the all-clear for the tsunami advisory. Returning home cautiously.,social_media
+2025-09-21T04:48:06.723216,tsunami_flooding,low,41.267,133.9832,"Family is safe, but the village is getting covered by water. #tsunamiflooding",social_media
+2025-09-21T13:15:06.723216,tsunami_flooding,critical,34.7279,142.3751,Water rising quickly near the coast in Sendai! Get to higher ground! #tsunami #Sendai,social_media
+2025-09-21T14:06:06.723216,tsunami_flooding,critical,40.8575,138.9151,News reporting a 3-meter tsunami wave expected in minutes. Seek high ground!,social_media
+2025-09-21T02:47:06.723216,general_hazard,low,31.0524,130.6071,Bridge looks unstable due to the water force. Avoid crossing! #damagedbridge,social_media
+2025-09-21T04:10:06.723216,earthquake_impact,low,37.0042,135.01,Is anyone else feeling these continuous tremors? So unsettling. #earthquake,social_media
+2025-09-21T00:43:06.723216,earthquake_impact,low,31.7284,129.5646,Experiencing aftershocks. Staying calm and following safety protocols. #safetyfirst,social_media
+2025-09-21T11:42:06.723216,tsunami_flooding,critical,35.5474,129.4465,People rushing inland from the waterfront. It looks serious. #coastaldanger,social_media
+2025-09-21T18:11:06.723216,general_hazard,low,43.6861,131.511,Glass shattered in my office. Emergency services are being called. #TokyoCrisis,social_media
+2025-09-21T13:04:06.723216,earthquake_impact,medium,32.8813,129.3969,Just felt a prolonged tremor. No visible damage yet. #earthquake,social_media
+2025-09-21T16:22:06.723216,general_hazard,low,30.6379,135.0633,OFFICIAL REPORT: Widespread power outages reported across Toshima Ward following seismic activity. Assess local conditions carefully.,official_report
+2025-09-21T07:36:06.723216,tsunami_flooding,low,38.339,130.4247,Never seen the water so agitated. This feels different. #tsunami,social_media
+2025-09-21T03:30:06.723216,tsunami_flooding,high,44.7138,131.766,Just heard the all-clear for the tsunami advisory. Returning home cautiously.,social_media
+2025-09-21T23:43:06.723216,road_closure,high,34.2981,141.525,Roads near the port are impassable due to water and debris. #roadclosure,social_media
+2025-09-21T07:35:06.723216,general_hazard,low,30.576,130.1234,Cracks appearing in the road near my house after the quake. Avoid this area! #damage #Tokyo,social_media
+2025-09-21T05:11:06.723216,earthquake_impact,high,44.6113,144.7822,Strong shaking felt in Tokyo! People are panicking. #earthquake #Tokyo,social_media
+2025-09-21T04:54:06.723216,tsunami_flooding,critical,37.8431,138.7366,News reporting a 3-meter tsunami wave expected in minutes. Seek high ground!,social_media
+2025-09-21T17:20:06.723216,tsunami_flooding,critical,41.0773,131.7406,News reporting a 3-meter tsunami wave expected in minutes. Seek high ground!,social_media
+2025-09-21T22:10:06.723216,general_hazard,low,44.7763,133.6257,"My house is fine, but I hear sirens in the distance. Pray for Tokyo.",social_media

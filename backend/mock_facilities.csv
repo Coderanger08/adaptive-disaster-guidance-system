@@ -1,0 +1,23 @@
+name,latitude,longitude,type
+Tokyo Dome Shelter 1,35.7058,139.7523,shelter
+Shinjuku Gyoen Shelter,35.6852,139.7118,shelter
+Ueno Park Shelter,35.7144,139.7741,shelter
+Imperial Palace East Garden Shelter,35.6888,139.757,shelter
+Roppongi Hills Shelter,35.6601,139.7291,shelter
+Tokyo Station Area Shelter,35.6812,139.7671,shelter
+Shibuya Crossing Shelter,35.6591,139.7004,shelter
+Sumida Park Shelter,35.7107,139.8037,shelter
+Yoyogi Park Shelter,35.671,139.6953,shelter
+Akihabara Shelter,35.7009,139.7744,shelter
+Somei Cemetery & Komagome Shelter,35.736,139.755,shelter
+Zoshigaya Cemetery Shelter,35.71,139.719,shelter
+Toshima Kuritsu Sogo Taiikujo Shelter,35.723,139.729,shelter
+Gakushuin University Shelter,35.71,139.708,shelter
+Rikkyo University Shelter,35.729,139.704,shelter
+Tokyo General Hospital,35.679,139.709,hospital
+Shinjuku Medical Center,35.694,139.697,hospital
+Ueno Emergency Hospital,35.717,139.778,hospital
+Roppongi Clinic,35.664,139.734,hospital
+Tokyo Central Fire Station,35.682,139.752,fire_station
+Shibuya Fire Department,35.661,139.699,fire_station
+Ueno Fire Station,35.713,139.775,fire_station

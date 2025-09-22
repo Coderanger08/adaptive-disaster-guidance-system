@@ -1,0 +1,2711 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_ce41d1619c7fb465379baa3d16fedfb9 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_ce41d1619c7fb465379baa3d16fedfb9" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_ce41d1619c7fb465379baa3d16fedfb9 = L.map(
+                "map_ce41d1619c7fb465379baa3d16fedfb9",
+                {
+                    center: [35.7295, 139.7101],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 15,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_02673576d41ae66026af415703d1894c = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_02673576d41ae66026af415703d1894c.addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var marker_891cbb7b4e3f5a6403dfb227da83cbce = L.marker(
+                [35.7295, 139.7101],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_32b73171fa4b69bd9ddca842067350ed = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "user",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7d0aa61c368d12333daf951e14aadc3e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5e4ff30a33bdf42d2062251846042aa2 = $(`<div id="html_5e4ff30a33bdf42d2062251846042aa2" style="width: 100.0%; height: 100.0%;">Your Location (Ikebukuro Station)</div>`)[0];
+                popup_7d0aa61c368d12333daf951e14aadc3e.setContent(html_5e4ff30a33bdf42d2062251846042aa2);
+            
+        
+
+        marker_891cbb7b4e3f5a6403dfb227da83cbce.bindPopup(popup_7d0aa61c368d12333daf951e14aadc3e)
+        ;
+
+        
+    
+    
+                marker_891cbb7b4e3f5a6403dfb227da83cbce.setIcon(icon_32b73171fa4b69bd9ddca842067350ed);
+            
+    
+            var marker_5781732485acd87cf22aefbc6735f04e = L.marker(
+                [35.729, 139.704],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_167a9f9807cf49b48c05edb157a41db7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_155df4abb96956d30e3341a4e573c1ee = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_31bc77a75a4f064e10fa3a2b6c714b76 = $(`<div id="html_31bc77a75a4f064e10fa3a2b6c714b76" style="width: 100.0%; height: 100.0%;">Shelter 1: Rikkyo University Shelter (Distance: 0.55 km)</div>`)[0];
+                popup_155df4abb96956d30e3341a4e573c1ee.setContent(html_31bc77a75a4f064e10fa3a2b6c714b76);
+            
+        
+
+        marker_5781732485acd87cf22aefbc6735f04e.bindPopup(popup_155df4abb96956d30e3341a4e573c1ee)
+        ;
+
+        
+    
+    
+                marker_5781732485acd87cf22aefbc6735f04e.setIcon(icon_167a9f9807cf49b48c05edb157a41db7);
+            
+    
+            var marker_c37980949e6740251b72c3032469e729 = L.marker(
+                [35.723, 139.729],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_f673b04516d5a6c05cbdcc437ede06c7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_96d3fabaa4ec089997118781d2bd97b9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_99fd61b978c1bc1e14e61c76a902611e = $(`<div id="html_99fd61b978c1bc1e14e61c76a902611e" style="width: 100.0%; height: 100.0%;">Shelter 2: Toshima Kuritsu Sogo Taiikujo Shelter (Distance: 1.85 km)</div>`)[0];
+                popup_96d3fabaa4ec089997118781d2bd97b9.setContent(html_99fd61b978c1bc1e14e61c76a902611e);
+            
+        
+
+        marker_c37980949e6740251b72c3032469e729.bindPopup(popup_96d3fabaa4ec089997118781d2bd97b9)
+        ;
+
+        
+    
+    
+                marker_c37980949e6740251b72c3032469e729.setIcon(icon_f673b04516d5a6c05cbdcc437ede06c7);
+            
+    
+            var marker_7d8a0194346a9a41c330dc9d78bf180f = L.marker(
+                [35.71, 139.708],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_a9fef67dc98e181670da18d5e25bcfa4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_886a5bba686fcce34537f7147b7e495c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2e5199da2339e4ca5ddc914ce38c7d09 = $(`<div id="html_2e5199da2339e4ca5ddc914ce38c7d09" style="width: 100.0%; height: 100.0%;">Shelter 3: Gakushuin University Shelter (Distance: 2.18 km)</div>`)[0];
+                popup_886a5bba686fcce34537f7147b7e495c.setContent(html_2e5199da2339e4ca5ddc914ce38c7d09);
+            
+        
+
+        marker_7d8a0194346a9a41c330dc9d78bf180f.bindPopup(popup_886a5bba686fcce34537f7147b7e495c)
+        ;
+
+        
+    
+    
+                marker_7d8a0194346a9a41c330dc9d78bf180f.setIcon(icon_a9fef67dc98e181670da18d5e25bcfa4);
+            
+    
+            var poly_line_4d7a8af26f0c5c667b7d8f5740ab72d6 = L.polyline(
+                [[35.7295, 139.7101], [35.7285, 139.7105], [35.727, 139.709], [35.7265, 139.7065], [35.7275, 139.7045], [35.729, 139.704]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            poly_line_4d7a8af26f0c5c667b7d8f5740ab72d6.bindTooltip(
+                `<div>
+                     Safest Route (Conceptual Detour)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_7e9a4f2ab06045e8a73c03c02bf59844 = L.marker(
+                [35.729, 139.712],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_a0f5c1850b5dc5d26e2d2863fa9bb7fd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "ban",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a5783a3c2901d9ee219153a6c91214bf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_df4bff5947d43f59b22853b68693f63b = $(`<div id="html_df4bff5947d43f59b22853b68693f63b" style="width: 100.0%; height: 100.0%;">Hazard: road_closure (Severity: high)<br>Source: Social Media<br>Message: Road completely blocked near Ikebukuro station eas...</div>`)[0];
+                popup_a5783a3c2901d9ee219153a6c91214bf.setContent(html_df4bff5947d43f59b22853b68693f63b);
+            
+        
+
+        marker_7e9a4f2ab06045e8a73c03c02bf59844.bindPopup(popup_a5783a3c2901d9ee219153a6c91214bf)
+        ;
+
+        
+    
+    
+                marker_7e9a4f2ab06045e8a73c03c02bf59844.setIcon(icon_a0f5c1850b5dc5d26e2d2863fa9bb7fd);
+            
+    
+            var marker_bff20857cd4ef5ceb0630876135313ec = L.marker(
+                [35.732, 139.705],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_7c4dbba338a0d0c8b82aeae36c869b78 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c3261d402f6484703a7d8a0ba922407c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7253fde954bc9aef609f216403f3fd3c = $(`<div id="html_7253fde954bc9aef609f216403f3fd3c" style="width: 100.0%; height: 100.0%;">Hazard: fire (Severity: critical)<br>Source: Social Media<br>Message: Small fire reported in a building near Rikkyo Univ...</div>`)[0];
+                popup_c3261d402f6484703a7d8a0ba922407c.setContent(html_7253fde954bc9aef609f216403f3fd3c);
+            
+        
+
+        marker_bff20857cd4ef5ceb0630876135313ec.bindPopup(popup_c3261d402f6484703a7d8a0ba922407c)
+        ;
+
+        
+    
+    
+                marker_bff20857cd4ef5ceb0630876135313ec.setIcon(icon_7c4dbba338a0d0c8b82aeae36c869b78);
+            
+    
+            var marker_651cc13668f8bff8609900f1b19e1ea1 = L.marker(
+                [35.728, 139.709],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_c6772ac548cdcfb337f2565b64e391cf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a70b667f785129f6fae98b7413a45c20 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_700b4e817411c3f283ebbc8432e345a7 = $(`<div id="html_700b4e817411c3f283ebbc8432e345a7" style="width: 100.0%; height: 100.0%;">Hazard: general_hazard (Severity: low)<br>Source: Social Media<br>Message: Partial road damage on Meiji-dori near Ikebukuro. ...</div>`)[0];
+                popup_a70b667f785129f6fae98b7413a45c20.setContent(html_700b4e817411c3f283ebbc8432e345a7);
+            
+        
+
+        marker_651cc13668f8bff8609900f1b19e1ea1.bindPopup(popup_a70b667f785129f6fae98b7413a45c20)
+        ;
+
+        
+    
+    
+                marker_651cc13668f8bff8609900f1b19e1ea1.setIcon(icon_c6772ac548cdcfb337f2565b64e391cf);
+            
+    
+            var marker_b6378c8679a302fd632f49892bd3c647 = L.marker(
+                [35.7315, 139.703],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_1e3ed71504d4795c52f99958f895d353 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_89f4a2abc4aff4deae973eb1c72c96fb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3e8c9088b44b19e951f94d679b375e87 = $(`<div id="html_3e8c9088b44b19e951f94d679b375e87" style="width: 100.0%; height: 100.0%;">Hazard: tsunami_flooding (Severity: critical)<br>Source: Official Report<br>Message: Reports of a gas leak incident near the intersecti...</div>`)[0];
+                popup_89f4a2abc4aff4deae973eb1c72c96fb.setContent(html_3e8c9088b44b19e951f94d679b375e87);
+            
+        
+
+        marker_b6378c8679a302fd632f49892bd3c647.bindPopup(popup_89f4a2abc4aff4deae973eb1c72c96fb)
+        ;
+
+        
+    
+    
+                marker_b6378c8679a302fd632f49892bd3c647.setIcon(icon_1e3ed71504d4795c52f99958f895d353);
+            
+    
+            var marker_5226d2e1bd9620303efac573f6f314bc = L.marker(
+                [35.7305, 139.7045],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_4cda6e58108e095c40084383c4946bbd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "ban",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_65c8e1dda23be2682516374fbbf3f772 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a4ed4acbd8fc82ed503b6545f2f436bb = $(`<div id="html_a4ed4acbd8fc82ed503b6545f2f436bb" style="width: 100.0%; height: 100.0%;">Hazard: road_closure (Severity: high)<br>Source: Social Media<br>Message: Debris scattered across the sidewalk along Rikkyo-...</div>`)[0];
+                popup_65c8e1dda23be2682516374fbbf3f772.setContent(html_a4ed4acbd8fc82ed503b6545f2f436bb);
+            
+        
+
+        marker_5226d2e1bd9620303efac573f6f314bc.bindPopup(popup_65c8e1dda23be2682516374fbbf3f772)
+        ;
+
+        
+    
+    
+                marker_5226d2e1bd9620303efac573f6f314bc.setIcon(icon_4cda6e58108e095c40084383c4946bbd);
+            
+    
+            var marker_4e4ff7d5ef57cdc7ed9f664ae4ac1b74 = L.marker(
+                [35.7298, 139.7085],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_5c07a09e28760b4149599d223b9b4206 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1646fd5cd933c6adfd978c3202e713ee = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_adec04a77dc993cd547700644626bdbd = $(`<div id="html_adec04a77dc993cd547700644626bdbd" style="width: 100.0%; height: 100.0%;">Hazard: general_hazard (Severity: low)<br>Source: Social Media<br>Message: Power lines down near Ikebukuro West Exit Park. Ar...</div>`)[0];
+                popup_1646fd5cd933c6adfd978c3202e713ee.setContent(html_adec04a77dc993cd547700644626bdbd);
+            
+        
+
+        marker_4e4ff7d5ef57cdc7ed9f664ae4ac1b74.bindPopup(popup_1646fd5cd933c6adfd978c3202e713ee)
+        ;
+
+        
+    
+    
+                marker_4e4ff7d5ef57cdc7ed9f664ae4ac1b74.setIcon(icon_5c07a09e28760b4149599d223b9b4206);
+            
+    
+            var marker_9cb0b941225d7950c9b443c75d554dce = L.marker(
+                [35.7295, 139.71],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_61ca1e10105fde409ef4cbf9859b7008 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_af5dc3dc0e056760122f2cb13fd591d9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_550660c07c4adf44f58de613820e1762 = $(`<div id="html_550660c07c4adf44f58de613820e1762" style="width: 100.0%; height: 100.0%;">Hazard: general_hazard (Severity: low)<br>Source: Official Report<br>Message: Official alert: Bridge instability detected on a p...</div>`)[0];
+                popup_af5dc3dc0e056760122f2cb13fd591d9.setContent(html_550660c07c4adf44f58de613820e1762);
+            
+        
+
+        marker_9cb0b941225d7950c9b443c75d554dce.bindPopup(popup_af5dc3dc0e056760122f2cb13fd591d9)
+        ;
+
+        
+    
+    
+                marker_9cb0b941225d7950c9b443c75d554dce.setIcon(icon_61ca1e10105fde409ef4cbf9859b7008);
+            
+    
+            var marker_32456090105bcac61f5a41f6cd4b2ef5 = L.marker(
+                [42.913, 133.4829],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_086b2cd8cf6203cae0e60ce8cf89386c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4311e8d62663d71f28ab60e1b0f579da = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d1388384ca6f01bad59539e96d31647c = $(`<div id="html_d1388384ca6f01bad59539e96d31647c" style="width: 100.0%; height: 100.0%;">Hazard: tsunami_flooding (Severity: high)<br>Source: Official Report<br>Message: OFFICIAL BULLETIN: Tsunami advisory remains in eff...</div>`)[0];
+                popup_4311e8d62663d71f28ab60e1b0f579da.setContent(html_d1388384ca6f01bad59539e96d31647c);
+            
+        
+
+        marker_32456090105bcac61f5a41f6cd4b2ef5.bindPopup(popup_4311e8d62663d71f28ab60e1b0f579da)
+        ;
+
+        
+    
+    
+                marker_32456090105bcac61f5a41f6cd4b2ef5.setIcon(icon_086b2cd8cf6203cae0e60ce8cf89386c);
+            
+    
+            var marker_8c4bfd5c3717bebe7b720ec2b439cab8 = L.marker(
+                [30.9931, 135.6499],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_8731b391fca1bf64cc0e097d2d9b0bbe = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e9233c6a760c9ed210718baf8bb45365 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d93f2a196c470b03a57900abb5441126 = $(`<div id="html_d93f2a196c470b03a57900abb5441126" style="width: 100.0%; height: 100.0%;">Hazard: tsunami_flooding (Severity: low)<br>Source: Social Media<br>Message: Family is safe, but the village is getting covered...</div>`)[0];
+                popup_e9233c6a760c9ed210718baf8bb45365.setContent(html_d93f2a196c470b03a57900abb5441126);
+            
+        
+
+        marker_8c4bfd5c3717bebe7b720ec2b439cab8.bindPopup(popup_e9233c6a760c9ed210718baf8bb45365)
+        ;
+
+        
+    
+    
+                marker_8c4bfd5c3717bebe7b720ec2b439cab8.setIcon(icon_8731b391fca1bf64cc0e097d2d9b0bbe);
+            
+    
+            var marker_cb407506c2c8630da68760de9b8c6f90 = L.marker(
+                [32.9438, 130.2154],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_0302a1f9bd6dee393d1afb4b84e063d9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_680a7668135188e07c8e4cb54905a504 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_97842f6a93a519b65bdd11f6633e6df7 = $(`<div id="html_97842f6a93a519b65bdd11f6633e6df7" style="width: 100.0%; height: 100.0%;">Hazard: earthquake_impact (Severity: low)<br>Source: Social Media<br>Message: Is anyone else feeling these continuous tremors? S...</div>`)[0];
+                popup_680a7668135188e07c8e4cb54905a504.setContent(html_97842f6a93a519b65bdd11f6633e6df7);
+            
+        
+
+        marker_cb407506c2c8630da68760de9b8c6f90.bindPopup(popup_680a7668135188e07c8e4cb54905a504)
+        ;
+
+        
+    
+    
+                marker_cb407506c2c8630da68760de9b8c6f90.setIcon(icon_0302a1f9bd6dee393d1afb4b84e063d9);
+            
+    
+            var marker_3f580ca9dbd526df3d32a5b17a8d3ebb = L.marker(
+                [44.7718, 137.0094],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_5f9554bd21ebd09478e97931039d8d1a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a2cb0e12912d264e777a30f5db66752e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_37900fcc7909dc1359953d028803cc35 = $(`<div id="html_37900fcc7909dc1359953d028803cc35" style="width: 100.0%; height: 100.0%;">Hazard: earthquake_impact (Severity: high)<br>Source: Social Media<br>Message: Strong shaking felt in Tokyo! People are panicking...</div>`)[0];
+                popup_a2cb0e12912d264e777a30f5db66752e.setContent(html_37900fcc7909dc1359953d028803cc35);
+            
+        
+
+        marker_3f580ca9dbd526df3d32a5b17a8d3ebb.bindPopup(popup_a2cb0e12912d264e777a30f5db66752e)
+        ;
+
+        
+    
+    
+                marker_3f580ca9dbd526df3d32a5b17a8d3ebb.setIcon(icon_5f9554bd21ebd09478e97931039d8d1a);
+            
+    
+            var marker_203e1bf69492a3650ad99beb8fb78d20 = L.marker(
+                [42.2582, 136.5012],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_0f92a0f5dbad384db67f5149ec064640 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_afa5141ee793e894200e5d7d380baec5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e68cf8c57c562d7ed3abf5dad1c72778 = $(`<div id="html_e68cf8c57c562d7ed3abf5dad1c72778" style="width: 100.0%; height: 100.0%;">Hazard: tsunami_flooding (Severity: high)<br>Source: Social Media<br>Message: Just heard the all-clear for the tsunami advisory....</div>`)[0];
+                popup_afa5141ee793e894200e5d7d380baec5.setContent(html_e68cf8c57c562d7ed3abf5dad1c72778);
+            
+        
+
+        marker_203e1bf69492a3650ad99beb8fb78d20.bindPopup(popup_afa5141ee793e894200e5d7d380baec5)
+        ;
+
+        
+    
+    
+                marker_203e1bf69492a3650ad99beb8fb78d20.setIcon(icon_0f92a0f5dbad384db67f5149ec064640);
+            
+    
+            var marker_2962a82896460e55237d7017caaee867 = L.marker(
+                [41.267, 133.9832],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_cece0d4f0c3cbb709cbdf6a166dd5f66 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ab92bbbe9dd5847c288063bddc95727d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_96bf2bdd3d167b150331843234811f75 = $(`<div id="html_96bf2bdd3d167b150331843234811f75" style="width: 100.0%; height: 100.0%;">Hazard: tsunami_flooding (Severity: low)<br>Source: Social Media<br>Message: Family is safe, but the village is getting covered...</div>`)[0];
+                popup_ab92bbbe9dd5847c288063bddc95727d.setContent(html_96bf2bdd3d167b150331843234811f75);
+            
+        
+
+        marker_2962a82896460e55237d7017caaee867.bindPopup(popup_ab92bbbe9dd5847c288063bddc95727d)
+        ;
+
+        
+    
+    
+                marker_2962a82896460e55237d7017caaee867.setIcon(icon_cece0d4f0c3cbb709cbdf6a166dd5f66);
+            
+    
+            var marker_176ccff828658c35f7e2734474cf19ce = L.marker(
+                [34.7279, 142.3751],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_13ff7c687c7c9c0339043f6292e72803 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a17a10ba3416606dc8a972ae6259f419 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ae06ac5b539aa0e5a0522c2f4e0dcd84 = $(`<div id="html_ae06ac5b539aa0e5a0522c2f4e0dcd84" style="width: 100.0%; height: 100.0%;">Hazard: tsunami_flooding (Severity: critical)<br>Source: Social Media<br>Message: Water rising quickly near the coast in Sendai! Get...</div>`)[0];
+                popup_a17a10ba3416606dc8a972ae6259f419.setContent(html_ae06ac5b539aa0e5a0522c2f4e0dcd84);
+            
+        
+
+        marker_176ccff828658c35f7e2734474cf19ce.bindPopup(popup_a17a10ba3416606dc8a972ae6259f419)
+        ;
+
+        
+    
+    
+                marker_176ccff828658c35f7e2734474cf19ce.setIcon(icon_13ff7c687c7c9c0339043f6292e72803);
+            
+    
+            var marker_2c24efb7137238c95e95a86fcf330449 = L.marker(
+                [40.8575, 138.9151],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_309e256ed8e78127e41a18bc24e51e95 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7a4e2105fdf9f3ac738f702a6ff620bf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_80ec008c5f3d6d5b00778d2931aefe9b = $(`<div id="html_80ec008c5f3d6d5b00778d2931aefe9b" style="width: 100.0%; height: 100.0%;">Hazard: tsunami_flooding (Severity: critical)<br>Source: Social Media<br>Message: News reporting a 3-meter tsunami wave expected in ...</div>`)[0];
+                popup_7a4e2105fdf9f3ac738f702a6ff620bf.setContent(html_80ec008c5f3d6d5b00778d2931aefe9b);
+            
+        
+
+        marker_2c24efb7137238c95e95a86fcf330449.bindPopup(popup_7a4e2105fdf9f3ac738f702a6ff620bf)
+        ;
+
+        
+    
+    
+                marker_2c24efb7137238c95e95a86fcf330449.setIcon(icon_309e256ed8e78127e41a18bc24e51e95);
+            
+    
+            var marker_2bbf7440258d897137c2fb023a56a660 = L.marker(
+                [31.0524, 130.6071],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_76977cd929b22df0b22eff05df6d9461 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_82f23fb3d9e36442fc97b3a2e5e42cd5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a378a7af95ab199cdeb362723ecd1972 = $(`<div id="html_a378a7af95ab199cdeb362723ecd1972" style="width: 100.0%; height: 100.0%;">Hazard: general_hazard (Severity: low)<br>Source: Social Media<br>Message: Bridge looks unstable due to the water force. Avoi...</div>`)[0];
+                popup_82f23fb3d9e36442fc97b3a2e5e42cd5.setContent(html_a378a7af95ab199cdeb362723ecd1972);
+            
+        
+
+        marker_2bbf7440258d897137c2fb023a56a660.bindPopup(popup_82f23fb3d9e36442fc97b3a2e5e42cd5)
+        ;
+
+        
+    
+    
+                marker_2bbf7440258d897137c2fb023a56a660.setIcon(icon_76977cd929b22df0b22eff05df6d9461);
+            
+    
+            var marker_8e802175e38e60d60ace26cabecdfdf2 = L.marker(
+                [37.0042, 135.01],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_a2e77b27dddf313c6f03ee5a824874a6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0bfff31ba4911626b25d5ec42ada4ad5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_41659ae4123aa7d95bf106c580c4ffad = $(`<div id="html_41659ae4123aa7d95bf106c580c4ffad" style="width: 100.0%; height: 100.0%;">Hazard: earthquake_impact (Severity: low)<br>Source: Social Media<br>Message: Is anyone else feeling these continuous tremors? S...</div>`)[0];
+                popup_0bfff31ba4911626b25d5ec42ada4ad5.setContent(html_41659ae4123aa7d95bf106c580c4ffad);
+            
+        
+
+        marker_8e802175e38e60d60ace26cabecdfdf2.bindPopup(popup_0bfff31ba4911626b25d5ec42ada4ad5)
+        ;
+
+        
+    
+    
+                marker_8e802175e38e60d60ace26cabecdfdf2.setIcon(icon_a2e77b27dddf313c6f03ee5a824874a6);
+            
+    
+            var marker_1cdaebd01b6f59ec4e31df1686abfb72 = L.marker(
+                [31.7284, 129.5646],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_529d24cfceafdf1e7cb5df23391a7e44 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6271061d321711531c739412747e8cfb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e99348375d89485984ed0aa6df29f0ac = $(`<div id="html_e99348375d89485984ed0aa6df29f0ac" style="width: 100.0%; height: 100.0%;">Hazard: earthquake_impact (Severity: low)<br>Source: Social Media<br>Message: Experiencing aftershocks. Staying calm and followi...</div>`)[0];
+                popup_6271061d321711531c739412747e8cfb.setContent(html_e99348375d89485984ed0aa6df29f0ac);
+            
+        
+
+        marker_1cdaebd01b6f59ec4e31df1686abfb72.bindPopup(popup_6271061d321711531c739412747e8cfb)
+        ;
+
+        
+    
+    
+                marker_1cdaebd01b6f59ec4e31df1686abfb72.setIcon(icon_529d24cfceafdf1e7cb5df23391a7e44);
+            
+    
+            var marker_991f85d43fd2ece97cdfe6d33dd62d30 = L.marker(
+                [35.5474, 129.4465],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_5ea928c0bacc2204b6eedb37b3df851f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_83f8b4d1898a2e5e3f0326745a704402 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e42910e9bce467b07e4cb7894fb0e261 = $(`<div id="html_e42910e9bce467b07e4cb7894fb0e261" style="width: 100.0%; height: 100.0%;">Hazard: tsunami_flooding (Severity: critical)<br>Source: Social Media<br>Message: People rushing inland from the waterfront. It look...</div>`)[0];
+                popup_83f8b4d1898a2e5e3f0326745a704402.setContent(html_e42910e9bce467b07e4cb7894fb0e261);
+            
+        
+
+        marker_991f85d43fd2ece97cdfe6d33dd62d30.bindPopup(popup_83f8b4d1898a2e5e3f0326745a704402)
+        ;
+
+        
+    
+    
+                marker_991f85d43fd2ece97cdfe6d33dd62d30.setIcon(icon_5ea928c0bacc2204b6eedb37b3df851f);
+            
+    
+            var marker_08edc4145a0295102ec837ebca6a911c = L.marker(
+                [43.6861, 131.511],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_75213db7bf97bcb1fe94bdc426d6687c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4e8a3788dfff1159e609f3a706191b29 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c7ee36422b9ad33aa429a84c83da59c7 = $(`<div id="html_c7ee36422b9ad33aa429a84c83da59c7" style="width: 100.0%; height: 100.0%;">Hazard: general_hazard (Severity: low)<br>Source: Social Media<br>Message: Glass shattered in my office. Emergency services a...</div>`)[0];
+                popup_4e8a3788dfff1159e609f3a706191b29.setContent(html_c7ee36422b9ad33aa429a84c83da59c7);
+            
+        
+
+        marker_08edc4145a0295102ec837ebca6a911c.bindPopup(popup_4e8a3788dfff1159e609f3a706191b29)
+        ;
+
+        
+    
+    
+                marker_08edc4145a0295102ec837ebca6a911c.setIcon(icon_75213db7bf97bcb1fe94bdc426d6687c);
+            
+    
+            var marker_d0fe70b1e8d5fd1d4bc84ed11a84ccbc = L.marker(
+                [32.8813, 129.3969],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_f030c4e0664e7a8e7f6383ba2df27c6b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cadd74a228df1f992ea91f441076d998 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0cc83ddc1fb8ad0efbe910b8bc8bfc83 = $(`<div id="html_0cc83ddc1fb8ad0efbe910b8bc8bfc83" style="width: 100.0%; height: 100.0%;">Hazard: earthquake_impact (Severity: medium)<br>Source: Social Media<br>Message: Just felt a prolonged tremor. No visible damage ye...</div>`)[0];
+                popup_cadd74a228df1f992ea91f441076d998.setContent(html_0cc83ddc1fb8ad0efbe910b8bc8bfc83);
+            
+        
+
+        marker_d0fe70b1e8d5fd1d4bc84ed11a84ccbc.bindPopup(popup_cadd74a228df1f992ea91f441076d998)
+        ;
+
+        
+    
+    
+                marker_d0fe70b1e8d5fd1d4bc84ed11a84ccbc.setIcon(icon_f030c4e0664e7a8e7f6383ba2df27c6b);
+            
+    
+            var marker_268531da5ebaae7751e371fa80a6914d = L.marker(
+                [30.6379, 135.0633],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_23c7f05571244eda8d18e71548c6941b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c6504bf1f53b75d3687ccac696bafa34 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6d9ec5a13e8f2a9c9ed3f94b026303d4 = $(`<div id="html_6d9ec5a13e8f2a9c9ed3f94b026303d4" style="width: 100.0%; height: 100.0%;">Hazard: general_hazard (Severity: low)<br>Source: Official Report<br>Message: OFFICIAL REPORT: Widespread power outages reported...</div>`)[0];
+                popup_c6504bf1f53b75d3687ccac696bafa34.setContent(html_6d9ec5a13e8f2a9c9ed3f94b026303d4);
+            
+        
+
+        marker_268531da5ebaae7751e371fa80a6914d.bindPopup(popup_c6504bf1f53b75d3687ccac696bafa34)
+        ;
+
+        
+    
+    
+                marker_268531da5ebaae7751e371fa80a6914d.setIcon(icon_23c7f05571244eda8d18e71548c6941b);
+            
+    
+            var marker_f4aacac8683f9c44ecf11947f8626c1c = L.marker(
+                [38.339, 130.4247],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_c1159a5f16e587ec3d7926b3596c1b71 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_527733ed397b50c968653f52faf2d0d8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eff64de9216955ca18edec521254c8dc = $(`<div id="html_eff64de9216955ca18edec521254c8dc" style="width: 100.0%; height: 100.0%;">Hazard: tsunami_flooding (Severity: low)<br>Source: Social Media<br>Message: Never seen the water so agitated. This feels diffe...</div>`)[0];
+                popup_527733ed397b50c968653f52faf2d0d8.setContent(html_eff64de9216955ca18edec521254c8dc);
+            
+        
+
+        marker_f4aacac8683f9c44ecf11947f8626c1c.bindPopup(popup_527733ed397b50c968653f52faf2d0d8)
+        ;
+
+        
+    
+    
+                marker_f4aacac8683f9c44ecf11947f8626c1c.setIcon(icon_c1159a5f16e587ec3d7926b3596c1b71);
+            
+    
+            var marker_c807d20647071f26737b917384c16839 = L.marker(
+                [44.7138, 131.766],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_bf9d6760639ec6d65e1c556ba3d0f48a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_90adb826991f3877b2311c87ddfb3661 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_abce1547225a01c544459fa4abe4afc0 = $(`<div id="html_abce1547225a01c544459fa4abe4afc0" style="width: 100.0%; height: 100.0%;">Hazard: tsunami_flooding (Severity: high)<br>Source: Social Media<br>Message: Just heard the all-clear for the tsunami advisory....</div>`)[0];
+                popup_90adb826991f3877b2311c87ddfb3661.setContent(html_abce1547225a01c544459fa4abe4afc0);
+            
+        
+
+        marker_c807d20647071f26737b917384c16839.bindPopup(popup_90adb826991f3877b2311c87ddfb3661)
+        ;
+
+        
+    
+    
+                marker_c807d20647071f26737b917384c16839.setIcon(icon_bf9d6760639ec6d65e1c556ba3d0f48a);
+            
+    
+            var marker_9dc01216dda292b3181f42443a876b51 = L.marker(
+                [34.2981, 141.525],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_2269ce3cfc0ed27dc4b77e7accd100de = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "ban",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_467e49307d8576633040c51412ebf1de = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c87aebce107c4138474ed3d6a6c9d2a9 = $(`<div id="html_c87aebce107c4138474ed3d6a6c9d2a9" style="width: 100.0%; height: 100.0%;">Hazard: road_closure (Severity: high)<br>Source: Social Media<br>Message: Roads near the port are impassable due to water an...</div>`)[0];
+                popup_467e49307d8576633040c51412ebf1de.setContent(html_c87aebce107c4138474ed3d6a6c9d2a9);
+            
+        
+
+        marker_9dc01216dda292b3181f42443a876b51.bindPopup(popup_467e49307d8576633040c51412ebf1de)
+        ;
+
+        
+    
+    
+                marker_9dc01216dda292b3181f42443a876b51.setIcon(icon_2269ce3cfc0ed27dc4b77e7accd100de);
+            
+    
+            var marker_deb1ee5acacc097066e43189f31ea089 = L.marker(
+                [30.576, 130.1234],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_16c5222a6056ad6c75cd11cb639db0c4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5d886bf49a6064b679cd9ab42b854c2a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e5f797ca6908376bc87dcbaea957c874 = $(`<div id="html_e5f797ca6908376bc87dcbaea957c874" style="width: 100.0%; height: 100.0%;">Hazard: general_hazard (Severity: low)<br>Source: Social Media<br>Message: Cracks appearing in the road near my house after t...</div>`)[0];
+                popup_5d886bf49a6064b679cd9ab42b854c2a.setContent(html_e5f797ca6908376bc87dcbaea957c874);
+            
+        
+
+        marker_deb1ee5acacc097066e43189f31ea089.bindPopup(popup_5d886bf49a6064b679cd9ab42b854c2a)
+        ;
+
+        
+    
+    
+                marker_deb1ee5acacc097066e43189f31ea089.setIcon(icon_16c5222a6056ad6c75cd11cb639db0c4);
+            
+    
+            var marker_3a4ae036ec4040074da46dbd7d19d943 = L.marker(
+                [44.6113, 144.7822],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_b6cfceb588a46dd4131636c25ff07437 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f9c2b39034dee487df4a8612d5f5a463 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_34b3e02c8d55f36a689c455f5f5301ec = $(`<div id="html_34b3e02c8d55f36a689c455f5f5301ec" style="width: 100.0%; height: 100.0%;">Hazard: earthquake_impact (Severity: high)<br>Source: Social Media<br>Message: Strong shaking felt in Tokyo! People are panicking...</div>`)[0];
+                popup_f9c2b39034dee487df4a8612d5f5a463.setContent(html_34b3e02c8d55f36a689c455f5f5301ec);
+            
+        
+
+        marker_3a4ae036ec4040074da46dbd7d19d943.bindPopup(popup_f9c2b39034dee487df4a8612d5f5a463)
+        ;
+
+        
+    
+    
+                marker_3a4ae036ec4040074da46dbd7d19d943.setIcon(icon_b6cfceb588a46dd4131636c25ff07437);
+            
+    
+            var marker_e6eb006d1fc4e82ab730d34712a6702a = L.marker(
+                [37.8431, 138.7366],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_743d55a6c6da5bc424dc343e7aaefeea = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a8d097c594fc77cc68f92d74b2d4125d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2c5bdeeca5e059aaf8c19bf891e98778 = $(`<div id="html_2c5bdeeca5e059aaf8c19bf891e98778" style="width: 100.0%; height: 100.0%;">Hazard: tsunami_flooding (Severity: critical)<br>Source: Social Media<br>Message: News reporting a 3-meter tsunami wave expected in ...</div>`)[0];
+                popup_a8d097c594fc77cc68f92d74b2d4125d.setContent(html_2c5bdeeca5e059aaf8c19bf891e98778);
+            
+        
+
+        marker_e6eb006d1fc4e82ab730d34712a6702a.bindPopup(popup_a8d097c594fc77cc68f92d74b2d4125d)
+        ;
+
+        
+    
+    
+                marker_e6eb006d1fc4e82ab730d34712a6702a.setIcon(icon_743d55a6c6da5bc424dc343e7aaefeea);
+            
+    
+            var marker_bb31c0f997eab8d145edfd0eb236ac05 = L.marker(
+                [41.0773, 131.7406],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_f61564b6d294a6448bb5139c33bee50d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_632adb608128e4ac051859e74b3b91fd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7a0e59227555b758259bac30f629ad4a = $(`<div id="html_7a0e59227555b758259bac30f629ad4a" style="width: 100.0%; height: 100.0%;">Hazard: tsunami_flooding (Severity: critical)<br>Source: Social Media<br>Message: News reporting a 3-meter tsunami wave expected in ...</div>`)[0];
+                popup_632adb608128e4ac051859e74b3b91fd.setContent(html_7a0e59227555b758259bac30f629ad4a);
+            
+        
+
+        marker_bb31c0f997eab8d145edfd0eb236ac05.bindPopup(popup_632adb608128e4ac051859e74b3b91fd)
+        ;
+
+        
+    
+    
+                marker_bb31c0f997eab8d145edfd0eb236ac05.setIcon(icon_f61564b6d294a6448bb5139c33bee50d);
+            
+    
+            var marker_158916203fd825ee8971edd9d5f6b07e = L.marker(
+                [44.7763, 133.6257],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_254aa3dbd391e3cb3d6cd815bd8993b8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b932e09dea3a13cd04dc88d4fd67b3df = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a1fb717dbc8620eba2934f4e4e8ea054 = $(`<div id="html_a1fb717dbc8620eba2934f4e4e8ea054" style="width: 100.0%; height: 100.0%;">Hazard: general_hazard (Severity: low)<br>Source: Social Media<br>Message: My house is fine, but I hear sirens in the distanc...</div>`)[0];
+                popup_b932e09dea3a13cd04dc88d4fd67b3df.setContent(html_a1fb717dbc8620eba2934f4e4e8ea054);
+            
+        
+
+        marker_158916203fd825ee8971edd9d5f6b07e.bindPopup(popup_b932e09dea3a13cd04dc88d4fd67b3df)
+        ;
+
+        
+    
+    
+                marker_158916203fd825ee8971edd9d5f6b07e.setIcon(icon_254aa3dbd391e3cb3d6cd815bd8993b8);
+            
+    
+            var circle_da598a9307da0b80f1e113048add4922 = L.circle(
+                [40.7634, 132.4153],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1000, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_9ae24303fa48741207f2ce770c24fbc5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aefd9b7489ef2058d6e3d5966a480b2a = $(`<div id="html_aefd9b7489ef2058d6e3d5966a480b2a" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 5</div>`)[0];
+                popup_9ae24303fa48741207f2ce770c24fbc5.setContent(html_aefd9b7489ef2058d6e3d5966a480b2a);
+            
+        
+
+        circle_da598a9307da0b80f1e113048add4922.bindPopup(popup_9ae24303fa48741207f2ce770c24fbc5)
+        ;
+
+        
+    
+    
+            var circle_862bb7196bc918250999862f55dfff25 = L.circle(
+                [42.0223, 144.4428],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkblue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1600, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_067ceca61e0cbf9ddd763acc24668197 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c4052299a8615859b994d91777f9e836 = $(`<div id="html_c4052299a8615859b994d91777f9e836" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 8</div>`)[0];
+                popup_067ceca61e0cbf9ddd763acc24668197.setContent(html_c4052299a8615859b994d91777f9e836);
+            
+        
+
+        circle_862bb7196bc918250999862f55dfff25.bindPopup(popup_067ceca61e0cbf9ddd763acc24668197)
+        ;
+
+        
+    
+    
+            var circle_babd0db84aa82e3aadd6187f56406693 = L.circle(
+                [42.9235, 129.6983],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1200, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_19c2d3028af1758a25e41701e5ac1ea9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b0d580d5b72efd9cdbe4f990ae7b9d5e = $(`<div id="html_b0d580d5b72efd9cdbe4f990ae7b9d5e" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 6</div>`)[0];
+                popup_19c2d3028af1758a25e41701e5ac1ea9.setContent(html_b0d580d5b72efd9cdbe4f990ae7b9d5e);
+            
+        
+
+        circle_babd0db84aa82e3aadd6187f56406693.bindPopup(popup_19c2d3028af1758a25e41701e5ac1ea9)
+        ;
+
+        
+    
+    
+            var circle_afff0c2018069e7212f67248fb464933 = L.circle(
+                [42.6523, 139.4008],
+                {"bubblingMouseEvents": true, "color": "lightgray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightgray", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 400, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_5459ce5783e8311f04e266a7c1992942 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_37a13076698d98e6de497e8a166f1489 = $(`<div id="html_37a13076698d98e6de497e8a166f1489" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 2</div>`)[0];
+                popup_5459ce5783e8311f04e266a7c1992942.setContent(html_37a13076698d98e6de497e8a166f1489);
+            
+        
+
+        circle_afff0c2018069e7212f67248fb464933.bindPopup(popup_5459ce5783e8311f04e266a7c1992942)
+        ;
+
+        
+    
+    
+            var circle_3d81b80d6ea6cc6e7a97d9e4c0131d50 = L.circle(
+                [31.3703, 129.8934],
+                {"bubblingMouseEvents": true, "color": "lightgray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightgray", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 200, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_b50a21f3fc1fc40974399bb388b9dc96 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5cd3301e9c551546ac4c4635bb43b150 = $(`<div id="html_5cd3301e9c551546ac4c4635bb43b150" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 1</div>`)[0];
+                popup_b50a21f3fc1fc40974399bb388b9dc96.setContent(html_5cd3301e9c551546ac4c4635bb43b150);
+            
+        
+
+        circle_3d81b80d6ea6cc6e7a97d9e4c0131d50.bindPopup(popup_b50a21f3fc1fc40974399bb388b9dc96)
+        ;
+
+        
+    
+    
+            var circle_eb9f95a30306aed15c95b478b74bfd5b = L.circle(
+                [31.7025, 143.0334],
+                {"bubblingMouseEvents": true, "color": "lightgray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightgray", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 800, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_269a4429893ba615fc33cea52749da8e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_49c7f4535bb31816f53f2fe5eca74058 = $(`<div id="html_49c7f4535bb31816f53f2fe5eca74058" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 4</div>`)[0];
+                popup_269a4429893ba615fc33cea52749da8e.setContent(html_49c7f4535bb31816f53f2fe5eca74058);
+            
+        
+
+        circle_eb9f95a30306aed15c95b478b74bfd5b.bindPopup(popup_269a4429893ba615fc33cea52749da8e)
+        ;
+
+        
+    
+    
+            var circle_59a7a3344565d3dbf444971bda5c1969 = L.circle(
+                [30.2583, 137.4276],
+                {"bubblingMouseEvents": true, "color": "lightgray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightgray", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 800, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_20da17652e0490fc5b421523e7a76e2c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_10e1cb2be975e6beb93a89a3e060c1f6 = $(`<div id="html_10e1cb2be975e6beb93a89a3e060c1f6" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 4</div>`)[0];
+                popup_20da17652e0490fc5b421523e7a76e2c.setContent(html_10e1cb2be975e6beb93a89a3e060c1f6);
+            
+        
+
+        circle_59a7a3344565d3dbf444971bda5c1969.bindPopup(popup_20da17652e0490fc5b421523e7a76e2c)
+        ;
+
+        
+    
+    
+            var circle_a9a497de831780765f751e36b1f6de6c = L.circle(
+                [35.5709, 132.1948],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1200, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_407dea7820046698d49db21d610ebcef = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_89735eabce1125c0e5d9fd3f6b3c1219 = $(`<div id="html_89735eabce1125c0e5d9fd3f6b3c1219" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 6</div>`)[0];
+                popup_407dea7820046698d49db21d610ebcef.setContent(html_89735eabce1125c0e5d9fd3f6b3c1219);
+            
+        
+
+        circle_a9a497de831780765f751e36b1f6de6c.bindPopup(popup_407dea7820046698d49db21d610ebcef)
+        ;
+
+        
+    
+    
+            var circle_476548b230ca348353525368a297d887 = L.circle(
+                [30.8652, 134.7188],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkblue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 2000, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_21b496e913bd1350635ef093978081dc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_70b43c5c6a5f18c4f837b63c1d45de84 = $(`<div id="html_70b43c5c6a5f18c4f837b63c1d45de84" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 10</div>`)[0];
+                popup_21b496e913bd1350635ef093978081dc.setContent(html_70b43c5c6a5f18c4f837b63c1d45de84);
+            
+        
+
+        circle_476548b230ca348353525368a297d887.bindPopup(popup_21b496e913bd1350635ef093978081dc)
+        ;
+
+        
+    
+    
+            var circle_12dfe89608e703c33097d653da7a3580 = L.circle(
+                [41.9186, 137.2107],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1400, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_e0d8afac438e4c17f522e71a443939a7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3a5ce0eb40c3d8bb1daf548d674db0c9 = $(`<div id="html_3a5ce0eb40c3d8bb1daf548d674db0c9" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 7</div>`)[0];
+                popup_e0d8afac438e4c17f522e71a443939a7.setContent(html_3a5ce0eb40c3d8bb1daf548d674db0c9);
+            
+        
+
+        circle_12dfe89608e703c33097d653da7a3580.bindPopup(popup_e0d8afac438e4c17f522e71a443939a7)
+        ;
+
+        
+    
+    
+            var circle_94504beb16c269de26a6c69bcc9d74e2 = L.circle(
+                [38.3691, 143.9254],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkblue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1800, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_44fef50faadb2684e1c68a51e7868aeb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5de8e9d26077ba511623ac15f2b87518 = $(`<div id="html_5de8e9d26077ba511623ac15f2b87518" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 9</div>`)[0];
+                popup_44fef50faadb2684e1c68a51e7868aeb.setContent(html_5de8e9d26077ba511623ac15f2b87518);
+            
+        
+
+        circle_94504beb16c269de26a6c69bcc9d74e2.bindPopup(popup_44fef50faadb2684e1c68a51e7868aeb)
+        ;
+
+        
+    
+    
+            var circle_e56514ae40c3aae30bf359b8e4f62abb = L.circle(
+                [38.6161, 143.6606],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1200, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_6ee58ad1c053fd4beca87b985e72a333 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cc35c902705aca1e73fb929f8fbe4dea = $(`<div id="html_cc35c902705aca1e73fb929f8fbe4dea" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 6</div>`)[0];
+                popup_6ee58ad1c053fd4beca87b985e72a333.setContent(html_cc35c902705aca1e73fb929f8fbe4dea);
+            
+        
+
+        circle_e56514ae40c3aae30bf359b8e4f62abb.bindPopup(popup_6ee58ad1c053fd4beca87b985e72a333)
+        ;
+
+        
+    
+    
+            var circle_36285c0ec1381966c4767837698b2baf = L.circle(
+                [39.528, 145.0187],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkblue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 2000, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_d735645821e2c2a1a6118153d82eed21 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3fda4b2ab36c659475f1f36f1d3d435f = $(`<div id="html_3fda4b2ab36c659475f1f36f1d3d435f" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 10</div>`)[0];
+                popup_d735645821e2c2a1a6118153d82eed21.setContent(html_3fda4b2ab36c659475f1f36f1d3d435f);
+            
+        
+
+        circle_36285c0ec1381966c4767837698b2baf.bindPopup(popup_d735645821e2c2a1a6118153d82eed21)
+        ;
+
+        
+    
+    
+            var circle_a0509d4694a9b48d617bb995e2a17ce6 = L.circle(
+                [38.2906, 137.7288],
+                {"bubblingMouseEvents": true, "color": "lightgray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightgray", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 600, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_034f72c822c0becca651333458c714d1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3b2de092f5414f3892d2739bbaf45095 = $(`<div id="html_3b2de092f5414f3892d2739bbaf45095" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 3</div>`)[0];
+                popup_034f72c822c0becca651333458c714d1.setContent(html_3b2de092f5414f3892d2739bbaf45095);
+            
+        
+
+        circle_a0509d4694a9b48d617bb995e2a17ce6.bindPopup(popup_034f72c822c0becca651333458c714d1)
+        ;
+
+        
+    
+    
+            var circle_c67ada3b70ad69fabd3f587da8c93305 = L.circle(
+                [44.6367, 129.407],
+                {"bubblingMouseEvents": true, "color": "lightgray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightgray", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 400, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_c51d5f7e9fa05446e79c87c9d3c48d12 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c2bef8d0388f2a6f6e3ebdb455a4ade2 = $(`<div id="html_c2bef8d0388f2a6f6e3ebdb455a4ade2" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 2</div>`)[0];
+                popup_c51d5f7e9fa05446e79c87c9d3c48d12.setContent(html_c2bef8d0388f2a6f6e3ebdb455a4ade2);
+            
+        
+
+        circle_c67ada3b70ad69fabd3f587da8c93305.bindPopup(popup_c51d5f7e9fa05446e79c87c9d3c48d12)
+        ;
+
+        
+    
+    
+            var circle_103212d3adc1ff33fa19778818041926 = L.circle(
+                [43.5097, 130.6307],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkblue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 2000, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_78940eada7987818fda0ef414a9f4033 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ba174c8eee3bc01b686271b0c3773544 = $(`<div id="html_ba174c8eee3bc01b686271b0c3773544" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 10</div>`)[0];
+                popup_78940eada7987818fda0ef414a9f4033.setContent(html_ba174c8eee3bc01b686271b0c3773544);
+            
+        
+
+        circle_103212d3adc1ff33fa19778818041926.bindPopup(popup_78940eada7987818fda0ef414a9f4033)
+        ;
+
+        
+    
+    
+            var circle_6e7f50a396c52504396d89793a91eb04 = L.circle(
+                [41.8928, 135.0197],
+                {"bubblingMouseEvents": true, "color": "lightgray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightgray", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 200, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_eda192daaecb65f34915c82d59bd75af = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5627f289231fc7252ac89402329e06bf = $(`<div id="html_5627f289231fc7252ac89402329e06bf" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 1</div>`)[0];
+                popup_eda192daaecb65f34915c82d59bd75af.setContent(html_5627f289231fc7252ac89402329e06bf);
+            
+        
+
+        circle_6e7f50a396c52504396d89793a91eb04.bindPopup(popup_eda192daaecb65f34915c82d59bd75af)
+        ;
+
+        
+    
+    
+            var circle_622a59970f0c07998d3b580cfd0e1908 = L.circle(
+                [30.5886, 145.992],
+                {"bubblingMouseEvents": true, "color": "lightgray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightgray", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 400, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_15ec16b05db0176f8884408052b346dd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2dbaac95aeac868d5160c381aa8cd638 = $(`<div id="html_2dbaac95aeac868d5160c381aa8cd638" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 2</div>`)[0];
+                popup_15ec16b05db0176f8884408052b346dd.setContent(html_2dbaac95aeac868d5160c381aa8cd638);
+            
+        
+
+        circle_622a59970f0c07998d3b580cfd0e1908.bindPopup(popup_15ec16b05db0176f8884408052b346dd)
+        ;
+
+        
+    
+    
+            var circle_599fe67ffc0fbef5e8ea452809cb6e3b = L.circle(
+                [34.1752, 142.8813],
+                {"bubblingMouseEvents": true, "color": "lightgray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightgray", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 400, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_1258b0109cd815fd1e28671514b9155d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_60ea4f7361d3329b0830dc455d45fc79 = $(`<div id="html_60ea4f7361d3329b0830dc455d45fc79" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 2</div>`)[0];
+                popup_1258b0109cd815fd1e28671514b9155d.setContent(html_60ea4f7361d3329b0830dc455d45fc79);
+            
+        
+
+        circle_599fe67ffc0fbef5e8ea452809cb6e3b.bindPopup(popup_1258b0109cd815fd1e28671514b9155d)
+        ;
+
+        
+    
+    
+            var circle_c60d685ad7fad3000e3d54649dd51527 = L.circle(
+                [32.866, 139.0444],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkblue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1600, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_110a05ea27fee55dda0da2665fc4a96f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c793b647ee78dd5e0c372d3793d0ad5c = $(`<div id="html_c793b647ee78dd5e0c372d3793d0ad5c" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 8</div>`)[0];
+                popup_110a05ea27fee55dda0da2665fc4a96f.setContent(html_c793b647ee78dd5e0c372d3793d0ad5c);
+            
+        
+
+        circle_c60d685ad7fad3000e3d54649dd51527.bindPopup(popup_110a05ea27fee55dda0da2665fc4a96f)
+        ;
+
+        
+    
+    
+            var circle_340d17cc07f75af822dd7a2f7db2fb58 = L.circle(
+                [30.9204, 136.2241],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkblue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 2000, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_c35dfa09c7c512088665a9f61b15fd24 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d6cb3432078e255485e87ab1a4a1d720 = $(`<div id="html_d6cb3432078e255485e87ab1a4a1d720" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 10</div>`)[0];
+                popup_c35dfa09c7c512088665a9f61b15fd24.setContent(html_d6cb3432078e255485e87ab1a4a1d720);
+            
+        
+
+        circle_340d17cc07f75af822dd7a2f7db2fb58.bindPopup(popup_c35dfa09c7c512088665a9f61b15fd24)
+        ;
+
+        
+    
+    
+            var circle_74ccbf7908f0916ec42612bcc9772ad6 = L.circle(
+                [35.6076, 142.7084],
+                {"bubblingMouseEvents": true, "color": "lightgray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightgray", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 400, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_910731d6c6797f5803a7a92d6e9a5e50 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ceadf875e55deee247d22991702931d5 = $(`<div id="html_ceadf875e55deee247d22991702931d5" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 2</div>`)[0];
+                popup_910731d6c6797f5803a7a92d6e9a5e50.setContent(html_ceadf875e55deee247d22991702931d5);
+            
+        
+
+        circle_74ccbf7908f0916ec42612bcc9772ad6.bindPopup(popup_910731d6c6797f5803a7a92d6e9a5e50)
+        ;
+
+        
+    
+    
+            var circle_d4c9a09c0baeb0e7ee46f5405e56cabf = L.circle(
+                [30.8349, 141.3665],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1000, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_a6951cd673839e86950b00aff120323e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e350ffae95ea4d66244b9e73aa77c2e9 = $(`<div id="html_e350ffae95ea4d66244b9e73aa77c2e9" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 5</div>`)[0];
+                popup_a6951cd673839e86950b00aff120323e.setContent(html_e350ffae95ea4d66244b9e73aa77c2e9);
+            
+        
+
+        circle_d4c9a09c0baeb0e7ee46f5405e56cabf.bindPopup(popup_a6951cd673839e86950b00aff120323e)
+        ;
+
+        
+    
+    
+            var circle_1d416ea9030f47ae6ae5dbee04cbab38 = L.circle(
+                [35.3725, 130.1943],
+                {"bubblingMouseEvents": true, "color": "lightgray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightgray", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 200, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_23acb31ef24ed60b064a97335ab44b97 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_70fc7bc82e34f44fdb64da21a13b144e = $(`<div id="html_70fc7bc82e34f44fdb64da21a13b144e" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 1</div>`)[0];
+                popup_23acb31ef24ed60b064a97335ab44b97.setContent(html_70fc7bc82e34f44fdb64da21a13b144e);
+            
+        
+
+        circle_1d416ea9030f47ae6ae5dbee04cbab38.bindPopup(popup_23acb31ef24ed60b064a97335ab44b97)
+        ;
+
+        
+    
+    
+            var circle_ef8129cc3da81c0d25dffaee4cc018ec = L.circle(
+                [32.8386, 139.1137],
+                {"bubblingMouseEvents": true, "color": "lightgray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightgray", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 200, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_655e13558bb58f1844e9bade679acd0d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c533c6ddff794779f858c159b04cf169 = $(`<div id="html_c533c6ddff794779f858c159b04cf169" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 1</div>`)[0];
+                popup_655e13558bb58f1844e9bade679acd0d.setContent(html_c533c6ddff794779f858c159b04cf169);
+            
+        
+
+        circle_ef8129cc3da81c0d25dffaee4cc018ec.bindPopup(popup_655e13558bb58f1844e9bade679acd0d)
+        ;
+
+        
+    
+    
+            var circle_3805898ee9c01080cd046cb3c2ffd1d3 = L.circle(
+                [41.879, 142.0853],
+                {"bubblingMouseEvents": true, "color": "lightgray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightgray", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 800, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_9b704aa878e4fed60ec1121092b2f87e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cc182ae9aad21c99ff684b9f325a9ead = $(`<div id="html_cc182ae9aad21c99ff684b9f325a9ead" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 4</div>`)[0];
+                popup_9b704aa878e4fed60ec1121092b2f87e.setContent(html_cc182ae9aad21c99ff684b9f325a9ead);
+            
+        
+
+        circle_3805898ee9c01080cd046cb3c2ffd1d3.bindPopup(popup_9b704aa878e4fed60ec1121092b2f87e)
+        ;
+
+        
+    
+    
+            var circle_0489b48b1d76446d2c0b72b970bc2c1f = L.circle(
+                [37.8075, 133.9693],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1400, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_64c8186d6539e2448f66938ed22d87fa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5ef2197e40034576587960242b1387b9 = $(`<div id="html_5ef2197e40034576587960242b1387b9" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 7</div>`)[0];
+                popup_64c8186d6539e2448f66938ed22d87fa.setContent(html_5ef2197e40034576587960242b1387b9);
+            
+        
+
+        circle_0489b48b1d76446d2c0b72b970bc2c1f.bindPopup(popup_64c8186d6539e2448f66938ed22d87fa)
+        ;
+
+        
+    
+    
+            var circle_3c899c6338dc588c6937c360e7991650 = L.circle(
+                [37.8976, 139.6639],
+                {"bubblingMouseEvents": true, "color": "lightgray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightgray", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 400, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_c09cb51507456a89a0c72d3464e38b73 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7bd375cb67e0d741bcd56c980e92c896 = $(`<div id="html_7bd375cb67e0d741bcd56c980e92c896" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 2</div>`)[0];
+                popup_c09cb51507456a89a0c72d3464e38b73.setContent(html_7bd375cb67e0d741bcd56c980e92c896);
+            
+        
+
+        circle_3c899c6338dc588c6937c360e7991650.bindPopup(popup_c09cb51507456a89a0c72d3464e38b73)
+        ;
+
+        
+    
+    
+            var circle_b7b5bd38dc7e9cf9d2b13dd7856e0c80 = L.circle(
+                [34.3505, 131.1235],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkblue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 2000, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_b2f88b93695c60a7dca377f6b2581b7e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b75ac495568e346a366a75c52efde7a1 = $(`<div id="html_b75ac495568e346a366a75c52efde7a1" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 10</div>`)[0];
+                popup_b2f88b93695c60a7dca377f6b2581b7e.setContent(html_b75ac495568e346a366a75c52efde7a1);
+            
+        
+
+        circle_b7b5bd38dc7e9cf9d2b13dd7856e0c80.bindPopup(popup_b2f88b93695c60a7dca377f6b2581b7e)
+        ;
+
+        
+    
+    
+            var circle_15a7052a02084ce8c0d24926bbd9d4d7 = L.circle(
+                [43.7389, 134.7075],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1400, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_edbd305bc1d46ced9dd42257cd1722fb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_af9c2b3808154a0145f45de82c3090d2 = $(`<div id="html_af9c2b3808154a0145f45de82c3090d2" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 7</div>`)[0];
+                popup_edbd305bc1d46ced9dd42257cd1722fb.setContent(html_af9c2b3808154a0145f45de82c3090d2);
+            
+        
+
+        circle_15a7052a02084ce8c0d24926bbd9d4d7.bindPopup(popup_edbd305bc1d46ced9dd42257cd1722fb)
+        ;
+
+        
+    
+    
+            var circle_e1ae27b103ef8d87240ad73b9cc6705f = L.circle(
+                [31.4804, 144.3041],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1400, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_c8042a0a09ba117da587353bb5c10ed4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7d40afe362b61b5a895b347a29d90f72 = $(`<div id="html_7d40afe362b61b5a895b347a29d90f72" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 7</div>`)[0];
+                popup_c8042a0a09ba117da587353bb5c10ed4.setContent(html_7d40afe362b61b5a895b347a29d90f72);
+            
+        
+
+        circle_e1ae27b103ef8d87240ad73b9cc6705f.bindPopup(popup_c8042a0a09ba117da587353bb5c10ed4)
+        ;
+
+        
+    
+    
+            var circle_1dd179ceefa167775885acd2825ec1a8 = L.circle(
+                [34.7507, 130.2909],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkblue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1600, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_dae15c3e01edf5e64fbefca10d9036b4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b4539f9f3eed209ee02bbe751584374e = $(`<div id="html_b4539f9f3eed209ee02bbe751584374e" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 8</div>`)[0];
+                popup_dae15c3e01edf5e64fbefca10d9036b4.setContent(html_b4539f9f3eed209ee02bbe751584374e);
+            
+        
+
+        circle_1dd179ceefa167775885acd2825ec1a8.bindPopup(popup_dae15c3e01edf5e64fbefca10d9036b4)
+        ;
+
+        
+    
+    
+            var circle_b7e659d374d88bd77490a67bdbe4b533 = L.circle(
+                [36.1363, 137.6265],
+                {"bubblingMouseEvents": true, "color": "lightgray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightgray", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 800, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_bff3c6277371b6bdbd66b75e7b023412 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_149a8c691dac8964ea715f28cc8ca551 = $(`<div id="html_149a8c691dac8964ea715f28cc8ca551" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 4</div>`)[0];
+                popup_bff3c6277371b6bdbd66b75e7b023412.setContent(html_149a8c691dac8964ea715f28cc8ca551);
+            
+        
+
+        circle_b7e659d374d88bd77490a67bdbe4b533.bindPopup(popup_bff3c6277371b6bdbd66b75e7b023412)
+        ;
+
+        
+    
+    
+            var circle_64c36a3eb282c1fb7ec4bbe328ee9cf5 = L.circle(
+                [35.6964, 136.3856],
+                {"bubblingMouseEvents": true, "color": "lightgray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightgray", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 600, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_500b6beb5293c0a68d81ccc9b5008679 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_02b34468966b8648441ba404c4f237c5 = $(`<div id="html_02b34468966b8648441ba404c4f237c5" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 3</div>`)[0];
+                popup_500b6beb5293c0a68d81ccc9b5008679.setContent(html_02b34468966b8648441ba404c4f237c5);
+            
+        
+
+        circle_64c36a3eb282c1fb7ec4bbe328ee9cf5.bindPopup(popup_500b6beb5293c0a68d81ccc9b5008679)
+        ;
+
+        
+    
+    
+            var circle_3fe0c876012d8c49a2cca76b8dd91720 = L.circle(
+                [42.8827, 137.0406],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkblue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 2000, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_56bdd44900b0d9a4b13f7c658c4f11d8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_acfdc62e75fae1f7a68e16e975841f3d = $(`<div id="html_acfdc62e75fae1f7a68e16e975841f3d" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 10</div>`)[0];
+                popup_56bdd44900b0d9a4b13f7c658c4f11d8.setContent(html_acfdc62e75fae1f7a68e16e975841f3d);
+            
+        
+
+        circle_3fe0c876012d8c49a2cca76b8dd91720.bindPopup(popup_56bdd44900b0d9a4b13f7c658c4f11d8)
+        ;
+
+        
+    
+    
+            var circle_616ef0d7dd523c64864e2265a58e84aa = L.circle(
+                [41.4076, 135.2703],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkblue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1600, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_81d2c2238553ab87f6f12b3a847b6494 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_85392fb57a8c8e4a7e6ff25fc7e43f2d = $(`<div id="html_85392fb57a8c8e4a7e6ff25fc7e43f2d" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 8</div>`)[0];
+                popup_81d2c2238553ab87f6f12b3a847b6494.setContent(html_85392fb57a8c8e4a7e6ff25fc7e43f2d);
+            
+        
+
+        circle_616ef0d7dd523c64864e2265a58e84aa.bindPopup(popup_81d2c2238553ab87f6f12b3a847b6494)
+        ;
+
+        
+    
+    
+            var circle_dc2ed97f5c165047d26d37688a02fc48 = L.circle(
+                [38.9337, 132.123],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkblue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1600, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_fc6e8ef0bee4cdcfcbd92925daf42ee9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9a489cbf26db8ac83910e36fe9a3acda = $(`<div id="html_9a489cbf26db8ac83910e36fe9a3acda" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 8</div>`)[0];
+                popup_fc6e8ef0bee4cdcfcbd92925daf42ee9.setContent(html_9a489cbf26db8ac83910e36fe9a3acda);
+            
+        
+
+        circle_dc2ed97f5c165047d26d37688a02fc48.bindPopup(popup_fc6e8ef0bee4cdcfcbd92925daf42ee9)
+        ;
+
+        
+    
+    
+            var circle_450ce3ca39cc85f5d5a31c0ba249aff9 = L.circle(
+                [45.8501, 140.8389],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkblue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1600, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_9b7e71db5e8dd15cf2ee4ae0612968e9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b8e007108f3b56b2ecf80796fad68787 = $(`<div id="html_b8e007108f3b56b2ecf80796fad68787" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 8</div>`)[0];
+                popup_9b7e71db5e8dd15cf2ee4ae0612968e9.setContent(html_b8e007108f3b56b2ecf80796fad68787);
+            
+        
+
+        circle_450ce3ca39cc85f5d5a31c0ba249aff9.bindPopup(popup_9b7e71db5e8dd15cf2ee4ae0612968e9)
+        ;
+
+        
+    
+    
+            var circle_68497ac95827e52f2c54bdbb6f94a215 = L.circle(
+                [32.8647, 138.6083],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1000, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_ab8d577591ae4dab7b23ae193ba81158 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fc724fec866786277899de6b2f100b61 = $(`<div id="html_fc724fec866786277899de6b2f100b61" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 5</div>`)[0];
+                popup_ab8d577591ae4dab7b23ae193ba81158.setContent(html_fc724fec866786277899de6b2f100b61);
+            
+        
+
+        circle_68497ac95827e52f2c54bdbb6f94a215.bindPopup(popup_ab8d577591ae4dab7b23ae193ba81158)
+        ;
+
+        
+    
+    
+            var circle_f33bd2d754b7e6f88e3cf9c8a1e43e46 = L.circle(
+                [31.5492, 137.1772],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1200, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_c3bfcd9d1f450244ca6ddfceddf961b8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e8d8b57cdcb4191cf697532a659e3663 = $(`<div id="html_e8d8b57cdcb4191cf697532a659e3663" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 6</div>`)[0];
+                popup_c3bfcd9d1f450244ca6ddfceddf961b8.setContent(html_e8d8b57cdcb4191cf697532a659e3663);
+            
+        
+
+        circle_f33bd2d754b7e6f88e3cf9c8a1e43e46.bindPopup(popup_c3bfcd9d1f450244ca6ddfceddf961b8)
+        ;
+
+        
+    
+    
+            var circle_5cdf0292c62a3fe56d8143f6aa2c5ea3 = L.circle(
+                [30.3273, 145.9275],
+                {"bubblingMouseEvents": true, "color": "lightgray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightgray", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 800, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_7523e798b9871d87e0c38f6fc1eb0c33 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f71bcb199bb727d9b9e0c5c88a332115 = $(`<div id="html_f71bcb199bb727d9b9e0c5c88a332115" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 4</div>`)[0];
+                popup_7523e798b9871d87e0c38f6fc1eb0c33.setContent(html_f71bcb199bb727d9b9e0c5c88a332115);
+            
+        
+
+        circle_5cdf0292c62a3fe56d8143f6aa2c5ea3.bindPopup(popup_7523e798b9871d87e0c38f6fc1eb0c33)
+        ;
+
+        
+    
+    
+            var circle_0624273efb0df3ee8d8c287765ebbf1f = L.circle(
+                [39.7287, 139.7738],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1000, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_aed8be295db908e49dc28b0135f64df4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5fa7c727d53594cb7a2c64e5defdb272 = $(`<div id="html_5fa7c727d53594cb7a2c64e5defdb272" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 5</div>`)[0];
+                popup_aed8be295db908e49dc28b0135f64df4.setContent(html_5fa7c727d53594cb7a2c64e5defdb272);
+            
+        
+
+        circle_0624273efb0df3ee8d8c287765ebbf1f.bindPopup(popup_aed8be295db908e49dc28b0135f64df4)
+        ;
+
+        
+    
+    
+            var circle_2f91af83e9dcef7dc6315cb09ff3c584 = L.circle(
+                [35.8758, 144.2845],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkblue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1800, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_97b6e8cc46555dfb1cfa7dbba1bef568 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_774ecd82ba3b396cca59cd2cb8398d02 = $(`<div id="html_774ecd82ba3b396cca59cd2cb8398d02" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 9</div>`)[0];
+                popup_97b6e8cc46555dfb1cfa7dbba1bef568.setContent(html_774ecd82ba3b396cca59cd2cb8398d02);
+            
+        
+
+        circle_2f91af83e9dcef7dc6315cb09ff3c584.bindPopup(popup_97b6e8cc46555dfb1cfa7dbba1bef568)
+        ;
+
+        
+    
+    
+            var circle_f7eab512347e785b7cf9db6e64bb8910 = L.circle(
+                [44.5213, 133.8996],
+                {"bubblingMouseEvents": true, "color": "lightgray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightgray", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 400, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_e64a9e72b8c7d49e04b93672f57f8d8c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b4c608acb50c65fb11083b8b4cbf94eb = $(`<div id="html_b4c608acb50c65fb11083b8b4cbf94eb" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 2</div>`)[0];
+                popup_e64a9e72b8c7d49e04b93672f57f8d8c.setContent(html_b4c608acb50c65fb11083b8b4cbf94eb);
+            
+        
+
+        circle_f7eab512347e785b7cf9db6e64bb8910.bindPopup(popup_e64a9e72b8c7d49e04b93672f57f8d8c)
+        ;
+
+        
+    
+    
+            var circle_a9408482d58f780361b5c1d8dd97a873 = L.circle(
+                [35.1896, 143.2016],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1000, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_94ed4c3d4d0da3a26e5148dbb5903a6a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_497409c54787e8941de0d46fb059b17c = $(`<div id="html_497409c54787e8941de0d46fb059b17c" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 5</div>`)[0];
+                popup_94ed4c3d4d0da3a26e5148dbb5903a6a.setContent(html_497409c54787e8941de0d46fb059b17c);
+            
+        
+
+        circle_a9408482d58f780361b5c1d8dd97a873.bindPopup(popup_94ed4c3d4d0da3a26e5148dbb5903a6a)
+        ;
+
+        
+    
+    
+            var circle_9ac19b3a0cb5a8495c74c1e695faf8e7 = L.circle(
+                [35.8606, 142.5114],
+                {"bubblingMouseEvents": true, "color": "lightgray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightgray", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 400, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_82f54c372238706edcebe7f57e88eb02 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_92e614ac0e667610cf7d83683c36b8b4 = $(`<div id="html_92e614ac0e667610cf7d83683c36b8b4" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 2</div>`)[0];
+                popup_82f54c372238706edcebe7f57e88eb02.setContent(html_92e614ac0e667610cf7d83683c36b8b4);
+            
+        
+
+        circle_9ac19b3a0cb5a8495c74c1e695faf8e7.bindPopup(popup_82f54c372238706edcebe7f57e88eb02)
+        ;
+
+        
+    
+    
+            var circle_f6b5e11d919f07f4eaffb90570fa4353 = L.circle(
+                [33.3824, 132.2415],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkblue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1600, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_1196a188fd444203f15e0d648b7d8536 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_14b1d7d1f74751575b10b750d761642c = $(`<div id="html_14b1d7d1f74751575b10b750d761642c" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 8</div>`)[0];
+                popup_1196a188fd444203f15e0d648b7d8536.setContent(html_14b1d7d1f74751575b10b750d761642c);
+            
+        
+
+        circle_f6b5e11d919f07f4eaffb90570fa4353.bindPopup(popup_1196a188fd444203f15e0d648b7d8536)
+        ;
+
+        
+    
+    
+            var circle_9461842cbedd931ebf5fa89f58dba458 = L.circle(
+                [45.7679, 141.3352],
+                {"bubblingMouseEvents": true, "color": "lightgray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightgray", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 800, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_06f4048c89c9fb70e09e73e954090488 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_45db03d59c7760d54cc0420c0690ef03 = $(`<div id="html_45db03d59c7760d54cc0420c0690ef03" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 4</div>`)[0];
+                popup_06f4048c89c9fb70e09e73e954090488.setContent(html_45db03d59c7760d54cc0420c0690ef03);
+            
+        
+
+        circle_9461842cbedd931ebf5fa89f58dba458.bindPopup(popup_06f4048c89c9fb70e09e73e954090488)
+        ;
+
+        
+    
+    
+            var circle_6d2af70f2c1e0c46f641e4791b629806 = L.circle(
+                [30.8534, 134.9656],
+                {"bubblingMouseEvents": true, "color": "lightgray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightgray", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 600, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_1b60c643bbae872b470ca60f3bf5d61e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2c6baadeaa80114a38af3e118c036ac3 = $(`<div id="html_2c6baadeaa80114a38af3e118c036ac3" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 3</div>`)[0];
+                popup_1b60c643bbae872b470ca60f3bf5d61e.setContent(html_2c6baadeaa80114a38af3e118c036ac3);
+            
+        
+
+        circle_6d2af70f2c1e0c46f641e4791b629806.bindPopup(popup_1b60c643bbae872b470ca60f3bf5d61e)
+        ;
+
+        
+    
+    
+            var circle_e759a26114fe164e3ad902060d26ad92 = L.circle(
+                [40.8156, 133.4713],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkblue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1600, "stroke": true, "weight": 3}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+        var popup_565fdd6a040bad6d400b85633e64f817 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d7560f2e9b5c8504ff019390e5b2a008 = $(`<div id="html_d7560f2e9b5c8504ff019390e5b2a008" style="width: 100.0%; height: 100.0%;">Seismic Vulnerability: 8</div>`)[0];
+                popup_565fdd6a040bad6d400b85633e64f817.setContent(html_d7560f2e9b5c8504ff019390e5b2a008);
+            
+        
+
+        circle_e759a26114fe164e3ad902060d26ad92.bindPopup(popup_565fdd6a040bad6d400b85633e64f817)
+        ;
+
+        
+    
+    
+            var marker_39214f60dd04eab1fcf278b2fbf12f9f = L.marker(
+                [35.694, 139.697],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_6211269bdca5bbcfec0cb81479457b67 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightred",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f30e0fadc60809e4718e2a587a9ab9c7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e87dbc3bee0b71788e5a3056476fa974 = $(`<div id="html_e87dbc3bee0b71788e5a3056476fa974" style="width: 100.0%; height: 100.0%;">Unaffected Hospital: Shinjuku Medical Center (4.12 km)</div>`)[0];
+                popup_f30e0fadc60809e4718e2a587a9ab9c7.setContent(html_e87dbc3bee0b71788e5a3056476fa974);
+            
+        
+
+        marker_39214f60dd04eab1fcf278b2fbf12f9f.bindPopup(popup_f30e0fadc60809e4718e2a587a9ab9c7)
+        ;
+
+        
+    
+    
+                marker_39214f60dd04eab1fcf278b2fbf12f9f.setIcon(icon_6211269bdca5bbcfec0cb81479457b67);
+            
+    
+            var marker_bb5f7bb42525da6c7df6aeb394509312 = L.marker(
+                [35.679, 139.709],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_7f50e6e7a4d0ac691007d526ceda0b86 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightred",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d54154f3f576503084962a7f8585d8d2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f5aec91762322976a516b22c41b2ec65 = $(`<div id="html_f5aec91762322976a516b22c41b2ec65" style="width: 100.0%; height: 100.0%;">Unaffected Hospital: Tokyo General Hospital (5.62 km)</div>`)[0];
+                popup_d54154f3f576503084962a7f8585d8d2.setContent(html_f5aec91762322976a516b22c41b2ec65);
+            
+        
+
+        marker_bb5f7bb42525da6c7df6aeb394509312.bindPopup(popup_d54154f3f576503084962a7f8585d8d2)
+        ;
+
+        
+    
+    
+                marker_bb5f7bb42525da6c7df6aeb394509312.setIcon(icon_7f50e6e7a4d0ac691007d526ceda0b86);
+            
+    
+            var marker_38d95ecab7bf7134c85d4b9e3879fd8f = L.marker(
+                [35.713, 139.775],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_9b77da9a3c9f6581f46a958592dd22a4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ec058bb46601784bbbd7afb98235608b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_abd389f7298d2a813b0f8372bf30e5c0 = $(`<div id="html_abd389f7298d2a813b0f8372bf30e5c0" style="width: 100.0%; height: 100.0%;">Unaffected Fire Station: Ueno Fire Station (6.14 km)</div>`)[0];
+                popup_ec058bb46601784bbbd7afb98235608b.setContent(html_abd389f7298d2a813b0f8372bf30e5c0);
+            
+        
+
+        marker_38d95ecab7bf7134c85d4b9e3879fd8f.bindPopup(popup_ec058bb46601784bbbd7afb98235608b)
+        ;
+
+        
+    
+    
+                marker_38d95ecab7bf7134c85d4b9e3879fd8f.setIcon(icon_9b77da9a3c9f6581f46a958592dd22a4);
+            
+    
+            var marker_858bf91f33c8a3e7f9f72cab2d3d90a2 = L.marker(
+                [35.682, 139.752],
+                {
+}
+            ).addTo(map_ce41d1619c7fb465379baa3d16fedfb9);
+        
+    
+            var icon_b2f83da82d87681247c17baf919d1fc7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0d94e3725fc9607a5a976f9d41459640 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_76da87f0151454c479c9b9c4d538191c = $(`<div id="html_76da87f0151454c479c9b9c4d538191c" style="width: 100.0%; height: 100.0%;">Unaffected Fire Station: Tokyo Central Fire Station (6.50 km)</div>`)[0];
+                popup_0d94e3725fc9607a5a976f9d41459640.setContent(html_76da87f0151454c479c9b9c4d538191c);
+            
+        
+
+        marker_858bf91f33c8a3e7f9f72cab2d3d90a2.bindPopup(popup_0d94e3725fc9607a5a976f9d41459640)
+        ;
+
+        
+    
+    
+                marker_858bf91f33c8a3e7f9f72cab2d3d90a2.setIcon(icon_b2f83da82d87681247c17baf919d1fc7);
+            
+</script>
+</html>
